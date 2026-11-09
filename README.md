@@ -6,7 +6,7 @@ El script reproduce todas las tablas y figuras del trabajo, y las tablas del Ane
 
 ## Datos
 
-Los microdatos no se incluyen en este repositorio. Son de acceso público y se descargan del portal de microdatos del INEI: [enlace].
+Los microdatos no se incluyen en este repositorio. Son de acceso público y se descargan del portal de microdatos del INEI: (https://proyectos.inei.gob.pe/microdatos/).
 
 Se necesitan cuatro archivos en formato SPSS (.sav), de los módulos 66, 67, 71 y 73 de la ENDES 2000:
 
