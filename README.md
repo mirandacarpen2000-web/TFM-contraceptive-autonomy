@@ -12,7 +12,7 @@ The script reproduces every table and figure in the thesis, and the tables in An
 
 ### Data
 
-The microdata are not included in this repository. They are publicly available from INEI's microdata portal: [link].
+The microdata are not included in this repository. They are publicly available from INEI's microdata portal: [https://www.gob.pe/institucion/inei/campa%C3%B1as/8604-encuesta-demografica-y-de-salud-familiar-endes].
 
 Four SPSS (.sav) files are needed, from modules 66, 67, 71 and 73 of the ENDES 2000:
 
@@ -68,7 +68,7 @@ El script reproduce todas las tablas y figuras del trabajo, y las tablas del Ane
 
 ### Datos
 
-Los microdatos no se incluyen en este repositorio. Son de acceso público y se descargan del portal de microdatos del INEI: [enlace].
+Los microdatos no se incluyen en este repositorio. Son de acceso público y se descargan del portal de microdatos del INEI: [(https://www.gob.pe/institucion/inei/campa%C3%B1as/8604-encuesta-demografica-y-de-salud-familiar-endes)].
 
 Se necesitan cuatro archivos en formato SPSS (.sav), de los módulos 66, 67, 71 y 73 de la ENDES 2000:
 
