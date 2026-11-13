@@ -12,7 +12,7 @@ The script reproduces every table and figure in the thesis, and the tables in An
 
 ### Data
 
-The microdata are not included in this repository. They are publicly available from INEI's microdata portal: [link].
+The microdata are not included in this repository. They are publicly available from INEI's microdata portal: https://www.data4sdgs.org/partner/inei-national-institute-statistics-and-information-peru.
 
 Four SPSS (.sav) files are needed, from modules 66, 67, 71 and 73 of the ENDES 2000:
 
