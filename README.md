@@ -56,7 +56,7 @@ All estimates are weighted with the survey's sample weight (V005). Proportions a
 
 ### Citation
 
-Carpenter Achugar, M. (2026). *Más allá del uptake. Medir la salud sexual y reproductiva: lo que la cuantificación permite conocer y lo que invisibiliza* [Master's thesis, Complutense University of Madrid].
+Carpenter Achugar, M. (2026). *Más allá del uptake. Medir la salud sexual y reproductiva: lo que la cuantificación permite conocer y lo que invisibiliza* [Master's thesis, Complutense University of Madrid] [Tentative, July, 2027].
 
 ---
 
@@ -112,4 +112,4 @@ Todas las estimaciones están ponderadas con el peso muestral (V005). Las propor
 
 ### Cita
 
-Carpenter Achugar, M. (2026). *Más allá del uptake. Medir la salud sexual y reproductiva: lo que la cuantificación permite conocer y lo que invisibiliza* [Trabajo de Fin de Máster, Universidad Complutense de Madrid].
+Carpenter Achugar, M. (2026). *Más allá del uptake. Medir la salud sexual y reproductiva: lo que la cuantificación permite conocer y lo que invisibiliza* [Trabajo de Fin de Máster, Universidad Complutense de Madrid] [Tentativamente Julio, 2027].
